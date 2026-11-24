@@ -399,6 +399,19 @@
       "descEn": "The journey of one particle of light — from the center of the Sun to Earth, in 3D · narrated",
       "urlEn": "https://sun.seeplore.com/en/",
       "field": "우주"
+    },
+    {
+      "id": "price",
+      "label": "세계에서 가장\n비싼 1g",
+      "title": "세계에서 가장 비싼 1g",
+      "url": "https://priceless.seeplore.com/",
+      "icon": "https://seeplore.com/icons/series/price.png",
+      "desc": "1g에 얼마? — 물에서 반물질까지, 1g의 값을 따라 우주까지 오르는 탑",
+      "titleEn": "The Most Expensive Gram in the World",
+      "labelEn": "The Most\nExpensive Gram",
+      "descEn": "How much for one gram? From water to antimatter, climb the price tower to space",
+      "urlEn": "https://priceless.seeplore.com/en/",
+      "field": "사회·경제"
     }
   ]
 }
