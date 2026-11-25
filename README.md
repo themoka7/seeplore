@@ -22,7 +22,7 @@
 
 ## 무엇인가요?
 
-seeplore는 **"왜 그럴까?"를 눈으로 따라가는 교육용 웹 다큐멘터리 시리즈**입니다. 지금까지 <!-- n -->36<!-- /n -->편을 냈고, 그중 <!-- nEn -->22<!-- /nEn -->편은 영어판도 있습니다.
+seeplore는 **"왜 그럴까?"를 눈으로 따라가는 교육용 웹 다큐멘터리 시리즈**입니다. 지금까지 <!-- n -->37<!-- /n -->편을 냈고, 그중 <!-- nEn -->23<!-- /nEn -->편은 영어판도 있습니다.
 
 - **축 하나를 따라갑니다.** 작품마다 시간·거리·깊이 같은 축이 하나 있습니다. 한국사는 연도, 바다는 수심, 블랙홀은 시계가 느려지는 정도. 축을 따라가면 이야기가 됩니다.
 - **보는 것과 듣는 것을 함께.** 장면을 직접 넘겨 볼 수도 있고, '다큐멘터리 모드'를 켜면 음성 해설에 맞춰 화면이 저절로 움직입니다.
@@ -62,7 +62,7 @@ seeplore는 **"왜 그럴까?"를 눈으로 따라가는 교육용 웹 다큐멘
 | <img src="https://seeplore.com/icons/series/ns.png" width="44" height="44" alt=""> | **[깊이로 보는 중성자별](https://neutron.seeplore.com/)** · [EN](https://neutron.seeplore.com/en/) | 지구에서 2,300광년, 1초에 161바퀴 도는 죽은 별의 겉과 속, 그리고 금이 태어나는 충돌까지 3D로 · 음성 해설 |
 | <img src="https://seeplore.com/icons/series/sun.png" width="44" height="44" alt=""> | **[태양 속으로](https://sun.seeplore.com/)** · [EN](https://sun.seeplore.com/en/) | 빛 알갱이 하나의 여정 — 태양의 중심에서 지구까지 3D로 · 음성 해설 |
 
-### AI·컴퓨터·공학·생명 · AI, Computers, Engineering & Life (13)
+### AI·컴퓨터·공학·생명 · AI, Computers, Engineering & Life (14)
 
 | | 작품 | 한 줄 소개 |
 |---|---|---|
@@ -79,6 +79,7 @@ seeplore는 **"왜 그럴까?"를 눈으로 따라가는 교육용 웹 다큐멘
 | <img src="https://seeplore.com/icons/series/drone.png" width="44" height="44" alt=""> | **[날개 4개로 나는 컴퓨터](https://drone.seeplore.com/)** · [EN](https://drone.seeplore.com/en/) | 프로펠러 4개와 1초에 1000번 계산하는 컴퓨터 — 드론이 뜨고, 숙여서 앞으로 가고, 돌풍을 버티는 원리를 3D로 · 드론 쇼 그리기 |
 | <img src="https://seeplore.com/icons/series/gps.png" width="44" height="44" alt=""> | **[길을 찾는 시간](https://gps.seeplore.com/)** · [EN](https://gps.seeplore.com/en/) | 아인슈타인이 없었다면 GPS가 잰 거리는 하루 11km씩 어긋난다 — 위성 공 세 개로 내 위치를 찾고, 위성 시계를 바로잡는 상대성 이론을 질문을 따라 계산해 보는 3D · 음성 해설 |
 | <img src="https://seeplore.com/icons/series/net.png" width="44" height="44" alt=""> | **[0.1초 해저 여행](https://internet.seeplore.com/)** · [EN](https://internet.seeplore.com/en/) | 인터넷은 구름이 아니라 바다 밑에 있다 — 부산에서 누른 영상이 해저 케이블로 태평양을 건너 미국에 다녀오는 0.1초를 3D · 음성 해설로 |
+| <img src="https://seeplore.com/icons/series/chip.png" width="44" height="44" alt=""> | **[반도체 칩이 만들어지는 시간](https://semiconductor.seeplore.com/)** · [EN](https://semiconductor.seeplore.com/en/) | 모래에서 칩까지 — 녹은 실리콘에서 수십억 개의 스위치까지, 약 4개월을 3D 타임랩스로 |
 
 ### 일상·마음·건강 · Everyday Life, Mind & Health (5)
 

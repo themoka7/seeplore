@@ -412,6 +412,19 @@
       "descEn": "How much for one gram? From water to antimatter, climb the price tower to space",
       "urlEn": "https://priceless.seeplore.com/en/",
       "field": "사회·경제"
+    },
+    {
+      "id": "chip",
+      "label": "반도체 칩이\n만들어지는 시간",
+      "title": "반도체 칩이 만들어지는 시간",
+      "url": "https://semiconductor.seeplore.com/",
+      "icon": "https://seeplore.com/icons/series/chip.png",
+      "desc": "모래에서 칩까지 — 녹은 실리콘에서 수십억 개의 스위치까지, 약 4개월을 3D 타임랩스로",
+      "titleEn": "How a Chip Is Made",
+      "labelEn": "How a Chip\nIs Made",
+      "descEn": "From sand to chip — from melted silicon to billions of switches, about four months in 3D time-lapse",
+      "urlEn": "https://semiconductor.seeplore.com/en/",
+      "field": "공학"
     }
   ]
 }
