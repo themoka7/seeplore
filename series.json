@@ -425,6 +425,19 @@
       "descEn": "From sand to chip — from melted silicon to billions of switches, about four months in 3D time-lapse",
       "urlEn": "https://semiconductor.seeplore.com/en/",
       "field": "공학"
+    },
+    {
+      "id": "lightning",
+      "label": "번개가 치는\n0.001초",
+      "title": "번개가 치는 0.001초",
+      "url": "https://lightning.seeplore.com/",
+      "icon": "https://seeplore.com/icons/series/lightning.png",
+      "desc": "번개는 아래에서 위로 친다 — 구름 속 전기에서 천둥까지, 번개 한 번의 0.001초를 따라가는 3D 다큐멘터리",
+      "titleEn": "Lightning in 0.001 Seconds",
+      "labelEn": "Lightning in\n0.001 Seconds",
+      "descEn": "Lightning goes up, not down — follow one strike in 0.001 seconds, from charge in the cloud to thunder, in 3D",
+      "urlEn": "https://lightning.seeplore.com/en/",
+      "field": "물리"
     }
   ]
 }
