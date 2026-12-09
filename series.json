@@ -438,6 +438,19 @@
       "descEn": "Lightning goes up, not down — follow one strike in 0.001 seconds, from charge in the cloud to thunder, in 3D",
       "urlEn": "https://lightning.seeplore.com/en/",
       "field": "물리"
+    },
+    {
+      "id": "mars",
+      "label": "화성에서\n하루 살기",
+      "title": "화성에서 하루 살기",
+      "url": "https://mars.seeplore.com/",
+      "icon": "https://seeplore.com/icons/series/mars.png",
+      "desc": "화성의 노을은 파란색 — 몸무게 38%, 영하 70도의 새벽, 작은 해, 달 둘. 화성의 하루를 3D로",
+      "titleEn": "A Day on Mars",
+      "labelEn": "A Day\non Mars",
+      "descEn": "The sunset on Mars is blue — 38% of your weight, a −70 °C dawn, a small Sun, two moons. One Martian day in 3D",
+      "urlEn": "https://mars.seeplore.com/en/",
+      "field": "우주"
     }
   ]
 }
